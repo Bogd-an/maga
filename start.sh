@@ -1,0 +1,1 @@
+poetry run ./run_receiver.sh --calibrate-broadside

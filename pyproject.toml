@@ -1,0 +1,24 @@
+[project]
+name = "nrf24-pluto-sdr"
+version = "0.1.0"
+description = "nRF24 packet receiver and decoder for PlutoSDR"
+readme = "README.md"
+requires-python = ">=3.12,<3.16"
+dependencies = [
+    "numpy>=2.5.4,<3.0",
+    "pyserial>=3.5,<4.0",
+    "pyadi-iio>=0.0.17,<0.1",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.nrf24-pluto.external-dependencies]
+receiver = [
+    "pyadi-iio >=0.0.17",
+    "libiio with network URI support",
+]
+rp2040 = [
+    "MicroPython firmware for RP2040-Zero",
+    "Firmware modules: machine, micropython, utime, neopixel",
+]

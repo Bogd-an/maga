@@ -1,0 +1,9 @@
+{
+  "name": "nRF24 Direction Finder",
+  "short_name": "nRF24",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220"
+}
